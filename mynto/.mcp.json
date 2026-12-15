@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mynto": {
+      "type": "http",
+      "url": "https://api.dashboard.mynto.no/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "mynto",
+  "displayName": "Mynto",
+  "version": "1.0.1",
+  "description": "Norwegian accounting for AS and ENK in Claude: deadlines, VAT returns (MVA), a-melding, invoices and year-end, with Mynto's connector. Mynto prepares filings and payments; you approve them in Mynto and move money yourself.",
+  "author": {
+    "name": "Eksire AS",
+    "url": "https://mynto.no"
+  },
+  "homepage": "https://mynto.no",
+  "repository": "https://github.com/Eksire-AS/mynto-claude",
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "norway",
+    "vat",
+    "mva",
+    "a-melding",
+    "payroll",
+    "invoicing",
+    "altinn",
+    "regnskap"
+  ],
+  "privacyPolicyUrl": "https://dashboard.mynto.no/personvern"
+}

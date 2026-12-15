@@ -1,0 +1,16 @@
+{
+  "name": "mynto",
+  "owner": { "name": "Eksire AS", "url": "https://mynto.no" },
+  "metadata": {
+    "description": "Mynto for Claude: Norwegian accounting, VAT, payroll and year-end for AS and ENK."
+  },
+  "plugins": [
+    {
+      "name": "mynto",
+      "source": "./mynto",
+      "description": "Norwegian accounting in Claude: VAT returns, a-melding, invoices and year-end with Mynto. Mynto never moves money.",
+      "category": "finance",
+      "homepage": "https://mynto.no"
+    }
+  ]
+}
